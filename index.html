@@ -1,0 +1,7 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Minute Watch</title><link rel="stylesheet" href="./style.css"></head>
+<body><main><header><h1>Minute Watch</h1><p>Find error bursts in a single hour of application logs.</p></header>
+<section><h2>Error timeline</h2><p id="notice" role="status"></p><div id="results"><div id="timeline" aria-label="Select a minute"></div>
+<h3 id="detail"></h3><p id="rule"></p><pre id="lines"></pre></div></section>
+<details><summary>Edit log excerpt</summary><label for="excerpt">One event per line within the same UTC hour. Use MM:SS, INFO, WARN or ERROR, then a message.</label><textarea id="excerpt" rows="10" spellcheck="false"></textarea>
+<button id="analyze">Analyze excerpt</button> <button id="restore">Restore sample</button></details></main><script type="module" src="./app.mjs"></script></body></html>
