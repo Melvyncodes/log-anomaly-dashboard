@@ -41,3 +41,12 @@ byId('excerpt').value = sample;
 byId('analyze').onclick = analyze;
 byId('restore').onclick = () => { byId('excerpt').value = sample; analyze(); };
 analyze();
+byId('timeline').addEventListener('keydown',event=>{
+ if(!['ArrowLeft','ArrowRight','Home','End'].includes(event.key))return;
+ const buttons=Array.from(byId('timeline').children);
+ const current=buttons.indexOf(event.target);
+ if(current<0)return;
+ event.preventDefault();
+ const next=event.key==='Home'?0:event.key==='End'?buttons.length-1:current+(event.key==='ArrowRight'?1:-1);
+ if(buttons[next]){selectMinute(next);buttons[next].focus();}
+});
