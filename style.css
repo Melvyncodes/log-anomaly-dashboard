@@ -1,10 +1,20 @@
-*{box-sizing:border-box}body{margin:0;background:#111528;color:#e9efff;font:1rem/1.55 "IBM Plex Mono",Consolas,monospace}main{max-width:60rem;margin:auto;padding:clamp(1rem,4vw,3rem)}header{border-bottom:2px solid #7397ff}h1,h2,h3,summary{font-family:"Barlow Condensed",system-ui,sans-serif}h1{font-size:clamp(3rem,8vw,5rem);letter-spacing:-.045em;margin:.25em 0}h2{margin-bottom:0}#notice{color:#ffd593}#timeline{background:#1c233e;display:flex;flex-wrap:wrap;gap:4px;padding:1rem}button,textarea{font:inherit}button{background:#293350;color:white;border:1px solid #8290ae;padding:.5rem;cursor:pointer}#timeline button{border:0;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;min-width:2.8rem}#timeline i{display:block;background:#95b4ff;width:1.15rem;margin-bottom:.4rem}.spike i{background:#ffb15e!important}[aria-pressed=true]{outline:2px solid #fff;outline-offset:-2px}pre{white-space:pre-wrap;overflow-wrap:anywhere;padding:1.1rem;border-left:4px solid #ffb15e;background:#1c233e}details{border-top:1px solid #8290ae;padding:1rem 0}summary{font-size:1.2rem;cursor:pointer}label,textarea{display:block;margin:1rem 0}textarea{width:100%;background:#0f1220;color:inherit;border:1px solid #8290ae;padding:.8rem}
+*{box-sizing:border-box}body{margin:0;background:#2B2D31;color:#D9DADC;font:1rem/1.55 "IBM Plex Mono",Consolas,monospace}main{max-width:60rem;margin:auto;padding:clamp(1rem,4vw,3rem)}header{border-bottom:2px solid #FFC93C}h1,h2,h3,summary{font-family:"Barlow Condensed",system-ui,sans-serif}h1{font-size:clamp(3rem,8vw,5rem);letter-spacing:-.045em;margin:.25em 0}h2{margin-bottom:0}#notice{color:#FFE293}#timeline{background:#36383D;display:flex;flex-wrap:wrap;gap:4px;padding:1rem}button,textarea{font:inherit}button{background:#46494F;color:#FAFAFA;border:1px solid #92959D;padding:.5rem;cursor:pointer}#timeline button{border:0;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;min-width:2.8rem}#timeline i{display:block;background:#FFE293;width:1.15rem;margin-bottom:.4rem}.spike i{background:#FFC93C!important}[aria-pressed=true]{outline:2px solid #FAFAFA;outline-offset:-2px}pre{white-space:pre-wrap;overflow-wrap:anywhere;padding:1.1rem;border-left:4px solid #FFC93C;background:#36383D}details{border-top:1px solid #92959D;padding:1rem 0}summary{font-size:1.2rem;cursor:pointer}label,textarea{display:block;margin:1rem 0}textarea{width:100%;background:#202125;color:inherit;border:1px solid #92959D;padding:.8rem}
 
 /* Step between timeline minutes with arrow keys and highlight the selected interval */
-#timeline{display:grid;grid-template-columns:repeat(auto-fit,minmax(3.2rem,1fr));align-items:stretch;padding:.65rem}#timeline button{font-size:.92rem;padding:.5rem .2rem}#timeline [aria-pressed=true]{background:#425486}#timeline button:focus-visible{outline:3px solid #ffca71;outline-offset:0}#lines{line-height:1.8}#detail{font-variant-numeric:tabular-nums}
+#timeline{display:grid;grid-template-columns:repeat(auto-fit,minmax(3.2rem,1fr));align-items:stretch;padding:.65rem}#timeline button{font-size:.92rem;padding:.5rem .2rem}#timeline [aria-pressed=true]{background:#46494F}#timeline button:focus-visible{outline:3px solid #FFC93C;outline-offset:0}#lines{line-height:1.8}#detail{font-variant-numeric:tabular-nums}
 :where(h1,h2,h3){text-wrap:balance}
 :where(button,summary,a,input,textarea,select):focus-visible{outline:3px solid currentColor;outline-offset:3px}
 :where(button,select,summary){cursor:pointer}
 :where(button:disabled,select:disabled){cursor:default}
 @media(max-width:40rem){main,fieldset,section,article,form,form>*{min-width:0}h1,h2,h3,p,li,dd{overflow-wrap:anywhere}input:not([type=checkbox]):not([type=radio]),textarea,select{font-size:16px;max-width:100%}button,summary{min-height:44px}}
 @media(prefers-reduced-motion:no-preference){button:not(:disabled){transition:filter .16s ease,box-shadow .16s ease}button:not(:disabled):hover{filter:brightness(1.08);box-shadow:0 2px 7px #0002}}
+
+/* Charcoal, silver and yellow */
+#timeline i{background:#D9DADC}
+.spike i{background:#FFC93C!important}
+#timeline [aria-pressed=true]{background:#46494F;outline-color:#FFC93C}
+#lines{border-color:#FFC93C}
+#analyze{background:#FFC93C;color:#2B2D31;border-color:#FFC93C}
+@media screen {
+  :is(button,a,select,input,textarea,summary):focus-visible { outline: 3px solid #FFC93C; outline-offset: 3px; box-shadow: 0 0 0 3px #2B2D31; }
+}
