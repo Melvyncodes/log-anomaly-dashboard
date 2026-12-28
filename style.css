@@ -1,3 +1,4 @@
+@import url("https://fonts.googleapis.com/css2?family=Rajdhani:wght@700&family=Roboto:wght@400;500;600;700&display=swap");
 *{box-sizing:border-box}body{margin:0;background:#0F1E3A;color:#F1F7FE;font:1rem/1.55 "IBM Plex Mono",Consolas,monospace}main{max-width:60rem;margin:auto;padding:clamp(1rem,4vw,3rem)}header{border-bottom:2px solid #FF8091}h1,h2,h3,summary{font-family:"Barlow Condensed",system-ui,sans-serif}h1{font-size:clamp(3rem,8vw,5rem);letter-spacing:-.045em;margin:.25em 0}h2{margin-bottom:0}#notice{color:#F1F7FE}#timeline{background:#192A49;display:flex;flex-wrap:wrap;gap:4px;padding:1rem}button,textarea{font:inherit}button{background:#21395F;color:white;border:1px solid #B7C7E3;padding:.5rem;cursor:pointer}#timeline button{border:0;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;min-width:2.8rem}#timeline i{display:block;background:#8BDDEA;width:1.15rem;margin-bottom:.4rem}.spike i{background:#FF8091!important}[aria-pressed=true]{outline:2px solid #F1F7FE;outline-offset:-2px}pre{white-space:pre-wrap;overflow-wrap:anywhere;padding:1.1rem;border-left:4px solid #FF8091;background:#192A49}details{border-top:1px solid #B7C7E3;padding:1rem 0}summary{font-size:1.2rem;cursor:pointer}label,textarea{display:block;margin:1rem 0}textarea{width:100%;background:#0F1E3A;color:inherit;border:1px solid #B7C7E3;padding:.8rem}
 
 /* Step between timeline minutes with arrow keys and highlight the selected interval */
@@ -51,4 +52,23 @@ main>header p{color:#B7C7E3;line-height:1.55;max-width:58ch;margin:.6em 0}
 
 
 
+}
+
+/* Rajdhani headings and Roboto interface */
+:root {
+  --display-face: "Rajdhani", "Helvetica Neue", Arial, sans-serif;
+  --reading-face: "Roboto", system-ui, sans-serif;
+}
+html, body, body :is(button, input, select, label, legend, summary, dt, dd, footer) {font-family:var(--reading-face)}
+body :is(h1,h2,h3) {font-family:var(--display-face);font-weight:700;line-height:1.14}
+body header h1, body #home h1, body .mast h1, body .hero h1 {letter-spacing:.015em;line-height:1.06;font-weight:700}
+body h2, body h3 {letter-spacing:.015em;text-wrap:balance}
+body :is(button,legend) {font-weight:700}
+body :is(td,dd,output) {font-variant-numeric:tabular-nums}
+
+
+
+@media(max-width:40rem){
+  body :is(h1,h2,h3,button,label){overflow-wrap:anywhere}
+  body :is(input,textarea,select){font-size:1rem}
 }
